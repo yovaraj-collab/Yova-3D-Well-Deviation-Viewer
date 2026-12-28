@@ -2,7 +2,7 @@ This app visualizes wellbore deviation in interactive 3D to support well interve
 
 Video in action: https://youtu.be/19S-0tEL1AE
 
-Download 3D Well Deviation Viewer HTML: [Download](https://github.com/yovaraj-collab/Yova-3D-Well-Deviation-Viewer/releases/download/Yova3DWellDeviation/Yova-3D-WellDeviation_Viewer.html)
+Download 3D Well Deviation Viewer HTML: [Download](https://github.com/yovaraj-collab/Yova-3D-Well-Deviation-Viewer/releases/download/Yova3DWellDeviationV2/Yova.s.deviation_viewer_v2.html)
 
 Click image below to play.
 
